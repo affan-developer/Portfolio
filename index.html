@@ -1,23 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Affan Khan | Portfolio</title>
-<meta name="description" content="Affan Khan — BCA student, aspiring IT professional and problem solver.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Affan Khan</title>
+<meta name="description" content="Affan Khan, BCA student in Chennai. Learning C and Python, building small real projects.">
 <style>
-:root{--blue:#2563eb;--navy:#0f172a;--muted:#64748b;--line:#e2e8f0;--bg:#f8fafc;--white:#fff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--navy);background:var(--white);line-height:1.65}a{color:inherit;text-decoration:none}.container{width:min(1100px,92%);margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.logo{font-weight:800;font-size:1.2rem;letter-spacing:-.04em}.logo span{color:var(--blue)}.links{display:flex;gap:28px;font-size:.92rem;color:#475569}.links a:hover{color:var(--blue)}.hero{padding:100px 0 90px;display:grid;grid-template-columns:1.4fr .8fr;gap:40px;align-items:center}.tag{display:inline-flex;align-items:center;gap:8px;border:1px solid #bfdbfe;background:#eff6ff;color:#1d4ed8;border-radius:999px;padding:6px 12px;font-size:.83rem;font-weight:600}.dot{width:8px;height:8px;background:#22c55e;border-radius:50%}.hero h1{font-size:clamp(2.8rem,6vw,4.7rem);line-height:1.08;letter-spacing:-.055em;margin:20px 0}.hero h1 span{color:var(--blue)}.hero p{color:var(--muted);font-size:1.13rem;max-width:600px}.buttons{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:650;font-size:.95rem;transition:.2s}.primary{background:var(--blue);color:white;box-shadow:0 8px 18px #2563eb25}.primary:hover{transform:translateY(-2px);background:#1d4ed8}.secondary{border:1px solid var(--line);background:white}.secondary:hover{background:var(--bg)}.profile-card{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:28px;position:relative;overflow:hidden}.profile-card:before{content:'';position:absolute;width:180px;height:180px;background:#dbeafe;border-radius:50%;right:-60px;top:-70px}.avatar{width:90px;height:90px;border-radius:24px;background:linear-gradient(135deg,#2563eb,#93c5fd);display:grid;place-items:center;color:#fff;font-weight:800;font-size:2rem;position:relative}.profile-card h3{margin:18px 0 2px}.profile-card .muted{color:var(--muted);margin:0}.mini-info{border-top:1px solid var(--line);margin-top:20px;padding-top:15px;font-size:.9rem;color:#475569}.mini-info div{margin:8px 0}.section{padding:76px 0;border-top:1px solid var(--line)}.section-head{margin-bottom:30px}.eyebrow{font-size:.82rem;color:var(--blue);text-transform:uppercase;letter-spacing:.12em;font-weight:750}.section h2{font-size:2.15rem;letter-spacing:-.045em;margin:7px 0 12px}.intro{color:var(--muted);max-width:720px}.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:34px}.about-text p{color:#475569}.highlight{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:24px}.highlight h3{margin-top:0}.highlight ul{padding-left:20px;color:#475569}.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill-card,.project-card,.edu-card{padding:22px;border:1px solid var(--line);border-radius:16px;background:white;transition:.2s}.skill-card:hover,.project-card:hover{transform:translateY(-3px);box-shadow:0 10px 28px #0f172a0a}.skill-card h3{margin:0 0 8px}.skill-card p{color:var(--muted);font-size:.92rem;margin:0}.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.project-top{height:120px;border-radius:12px;background:linear-gradient(135deg,#eff6ff,#dbeafe);display:flex;align-items:center;justify-content:center;color:var(--blue);font-size:2rem;margin-bottom:16px}.project-card h3{margin:0 0 6px}.project-card p{color:var(--muted);font-size:.92rem}.project-label{font-size:.75rem;color:var(--blue);font-weight:700;text-transform:uppercase;letter-spacing:.08em}.edu-card{display:flex;justify-content:space-between;gap:20px;align-items:center}.edu-card p{color:var(--muted);margin:5px 0}.badge{background:#eff6ff;color:#1d4ed8;padding:5px 10px;border-radius:999px;font-size:.8rem;font-weight:650;white-space:nowrap}.contact{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:32px;display:flex;justify-content:space-between;gap:24px;align-items:center}.contact p{color:var(--muted);max-width:600px}.contact-links{display:flex;gap:12px;flex-wrap:wrap}.footer{padding:28px 0;color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:16px}.fade{animation:fadeUp .7s ease both}@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
-@media(max-width:800px){.hero{grid-template-columns:1fr;padding:65px 0}.profile-card{max-width:430px}.about-grid{grid-template-columns:1fr}.skills,.projects{grid-template-columns:repeat(2,1fr)}.contact{align-items:flex-start;flex-direction:column}}
-@media(max-width:540px){.links{gap:12px;font-size:.82rem}.links a:nth-child(2),.links a:nth-child(3){display:none}.hero h1{font-size:2.7rem}.skills,.projects{grid-template-columns:1fr}.section{padding:55px 0}.edu-card{align-items:flex-start;flex-direction:column}.footer{flex-direction:column}}
+:root{--paper:#f5f8fc;--ink:#1c2736;--soft:#566174;--rule:#d5deea;--margin:#cf4b45;--pen:#2d4fb8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;font-size:1.06rem;line-height:1.75}
+body:before{content:"";position:fixed;top:0;bottom:0;left:max(14px,calc(50% - 400px));width:2px;background:var(--margin);opacity:.55}
+a{color:var(--pen);text-underline-offset:3px}
+a:hover{color:var(--ink)}
+a:focus-visible{outline:2px solid var(--pen);outline-offset:3px}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px 0 44px}
+header{padding:28px 0 0;display:flex;gap:22px;flex-wrap:wrap;font-size:.95rem}
+header a{color:var(--soft)}
+header a:hover{color:var(--pen)}
+.hero{padding:70px 0 54px}
+h1{font-size:clamp(2.6rem,8vw,4.2rem);line-height:1.05;margin:0 0 22px;letter-spacing:-.02em}
+.lead{font-size:1.2rem;max-width:34em;margin:0 0 28px}
+pre{margin:0;padding:16px 18px;background:#fff;border:1px solid var(--rule);border-left:3px solid var(--pen);font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;font-size:.86rem;line-height:1.6;overflow-x:auto}
+pre .c{color:var(--soft)}
+section{padding:40px 0;border-top:1px solid var(--rule)}
+h2{font-size:1.5rem;margin:0 0 14px}
+p{margin:0 0 14px;max-width:36em}
+dl{margin:0}
+dt{font-weight:bold;margin-top:16px}
+dd{margin:0;color:var(--soft);max-width:36em}
+.proj{margin-bottom:26px}
+.proj h3{font-size:1.1rem;margin:0}
+.proj .st{font-size:.88rem;color:var(--soft);font-style:italic;margin:0 0 4px}
+.proj p{margin:0}
+footer{padding:30px 0 60px;border-top:1px solid var(--rule);color:var(--soft);font-size:.9rem}
+@media(max-width:520px){body{font-size:1rem}.hero{padding:48px 0 40px}}
 </style>
 </head>
 <body>
-<header class="container nav"><a class="logo" href="#home">Affan<span>.</span></a><nav class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
+<div class="wrap">
+<header>
+<a href="#about">About</a>
+<a href="#learning">What I'm learning</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</header>
+
 <main>
-<section id="home" class="container hero fade"><div><div class="tag"><span class="dot"></span> Open to learning & opportunities</div><h1>Hi, I'm Affan.<br><span>Aspiring IT Professional.</span></h1><p>BCA student interested in technology, problem-solving, and building practical skills. I'm eager to learn, work on real-world tasks, and grow through hands-on experience.</p><div class="buttons"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn secondary" href="#contact">Get in touch</a></div></div><aside class="profile-card"><div class="avatar">AK</div><h3>Affan Khan</h3><p class="muted">BCA Student · Aspiring IT Professional</p><div class="mini-info"><div>⌖ Based in Chennai, India</div><div>✦ Focused on learning by doing</div><div>⌘ Interested in practical IT experience</div></div></aside></section>
-<section id="about" class="section"><div class="container"><div class="section-head"><div class="eyebrow">A little about me</div><h2>Curious by nature.<br>Growing through practice.</h2></div><div class="about-grid"><div class="about-text"><p>I'm currently pursuing a Bachelor of Computer Applications (BCA). I enjoy exploring how technology works and improving my problem-solving skills.</p><p>I'm especially interested in gaining practical experience in the IT field—working on tasks, learning from real projects, and developing the skills that matter in a professional environment. I believe consistent practice and curiosity are the best ways to grow.</p></div><div class="highlight"><h3>What I'm working toward</h3><ul><li>Building a stronger technical foundation</li><li>Practicing with hands-on projects</li><li>Improving communication and teamwork</li><li>Getting real-world IT experience</li></ul></div></div></div></section>
-<section id="skills" class="section"><div class="container"><div class="section-head"><div class="eyebrow">My toolkit</div><h2>Skills & learning</h2><p class="intro">A growing set of skills. This section can be updated as I gain proficiency and experience.</p></div><div class="skills"><div class="skill-card"><h3>Programming</h3><p>Add languages you're currently comfortable using.</p></div><div class="skill-card"><h3>Problem Solving</h3><p>Logical thinking and breaking tasks into steps.</p></div><div class="skill-card"><h3>Computer Fundamentals</h3><p>Core concepts of computers and technology.</p></div><div class="skill-card"><h3>Digital Productivity</h3><p>Documents, presentations, spreadsheets, and tools.</p></div><div class="skill-card"><h3>Learning Mindset</h3><p>Curious, adaptable, and open to feedback.</p></div><div class="skill-card"><h3>Communication</h3><p>Developing clear communication and collaboration.</p></div></div></div></section>
-<section id="projects" class="section"><div class="container"><div class="section-head"><div class="eyebrow">Things I've built</div><h2>Projects</h2><p class="intro">Projects will be added here as I build and learn. Each card can include a short description, tools used, and a link to the source code.</p></div><div class="projects"><article class="project-card"><div class="project-top">⌘</div><div class="project-label">Project 01</div><h3>Project coming soon</h3><p>A space for my first project—its purpose, features, and what I learned while building it.</p></article><article class="project-card"><div class="project-top">✧</div><div class="project-label">Project 02</div><h3>Project coming soon</h3><p>I'll add details here when I complete another practical project.</p></article><article class="project-card"><div class="project-top">⌁</div><div class="project-label">Project 03</div><h3>Project coming soon</h3><p>More experiments, ideas, and hands-on work will appear here over time.</p></article></div></div></section>
-<section id="education" class="section"><div class="container"><div class="section-head"><div class="eyebrow">My education</div><h2>Education</h2></div><div class="edu-card"><div><h3>Bachelor of Computer Applications (BCA)</h3><p>Currently pursuing · Undergraduate</p></div><span class="badge">In progress</span></div></div></section>
-<section id="contact" class="section"><div class="container"><div class="contact"><div><div class="eyebrow">Let's connect</div><h2>I'm open to learning opportunities.</h2><p>Interested in internships, practical IT experience, collaborations, or connecting with people in tech? Feel free to reach out.</p></div><div class="contact-links"><a class="btn primary" href="mailto:your-email@example.com">Email me ↗</a><a class="btn secondary" href="#home">Back to top ↑</a></div></div></div></section>
-</main><footer class="container footer"><span>© 2026 Affan Khan</span><span>Designed with simplicity & purpose.</span></footer>
-</body></html>
+<div class="hero">
+<h1>Affan Khan</h1>
+<p class="lead">I'm a BCA student in Chennai. I'm learning to program, and I learn best by building things people can actually use.</p>
+<pre><span class="c">/* hello.c */</span>
+#include &lt;stdio.h&gt;
+
+int main(void) {
+    printf("Hi, I'm Affan.\n");
+    return 0;
+}</pre>
+</div>
+
+<section id="about">
+<h2>About</h2>
+<p>I'm in my BCA right now. In class we cover C, Python, how a computer works inside, and the everyday office tools.</p>
+<p>Outside class I try to build small things. My brother runs a bike repair shop, so I'm making him a simple website to keep track of repairs. I'm looking for an internship or any practical IT work where I can learn from real tasks.</p>
+</section>
+
+<section id="learning">
+<h2>What I'm learning</h2>
+<dl>
+<dt>C</dt>
+<dd>My first language. I write the lab programs in it and I'm turning a calculator into a proper project.</dd>
+<dt>Python</dt>
+<dd>Just getting started. I'm still at the basics.</dd>
+<dt>HTML and CSS</dt>
+<dd>Enough to build and publish a simple site like this one.</dd>
+<dt>How computers work</dt>
+<dd>Registers, memory, buses and how the CPU runs instructions. This is from my Computer Organization course.</dd>
+<dt>Word, Excel, PowerPoint</dt>
+<dd>Comfortable with documents, sheets and slides.</dd>
+</dl>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="proj">
+<h3>Calculator in C</h3>
+<p class="st">In progress</p>
+<p>A menu-driven calculator, built with functions and kept in separate files so it's a real project, not a single long program.</p>
+</div>
+<div class="proj">
+<h3>Repair shop website</h3>
+<p class="st">In progress</p>
+<p>A site for my brother's bike repair shop to note down bikes and repairs. It runs on free tools, so it costs nothing to keep online.</p>
+</div>
+<div class="proj">
+<h3>This portfolio</h3>
+<p class="st">Live</p>
+<p>Plain HTML and CSS, hosted free on GitHub Pages.</p>
+</div>
+<p>My code is on <a href="https://github.com/affan-developer">GitHub</a>.</p>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<p>Bachelor of Computer Applications (BCA). Currently studying.</p>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>If you have an internship, a small task, or just want to talk about tech, write to me.</p>
+<p>Email: <a href="mailto:YOUR_EMAIL@gmail.com">YOUR_EMAIL@gmail.com</a></p>
+</section>
+</main>
+
+<footer>&copy; 2026 Affan Khan. Chennai, India.</footer>
+</div>
+</body>
+</html>
